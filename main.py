@@ -1,4 +1,3 @@
-import os
 from pathlib import Path
 
 # Your houseplant's one-line review of you.
