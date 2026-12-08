@@ -3,6 +3,7 @@ from pathlib import Path
 # Your houseplant's one-line review of you.
 # The entry is one line of 189 characters, written in the
 # houseplant's voice: three stars, with one scheduling demand.
+# Keep the line exactly as given; the program writes it verbatim.
 ENTRY = (
     "Three stars. He waters me like a rumor — occasionally, and only "
     "after I have gone limp. The light is fine and the pep talks are "
